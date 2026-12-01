@@ -1,0 +1,16 @@
+{
+	// Request to API endpoint.
+	"url": "/",                                       // Relative to base URL
+	"method": "GET",
+	"headers": {},                                    // Additional HTTP headers
+	"qs": {                                           // Query string
+		"engine": "google_news",                      // Fixed engine for this module.
+		"q": "{{parameters.q}}",                      // Parameters below are defined in Mappable parameters.
+		"location": "{{parameters.location}}",        // Optional params left empty are not sent.
+		"gl": "{{parameters.gl}}",
+		"hl": "{{parameters.hl}}",
+		"time_period": "{{parameters.time_period}}",
+		"sort_by": "{{parameters.sort_by}}",
+		"page": "{{parameters.page}}"
+	}
+}

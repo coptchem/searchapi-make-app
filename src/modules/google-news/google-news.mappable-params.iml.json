@@ -1,0 +1,56 @@
+// Defines module input parameters for the Google News engine.
+[
+    {
+        "name": "q",
+        "type": "text",
+        "label": "Query",
+        "help": "The search query. For example, `artificial intelligence`.",
+        "required": true
+    },
+    {
+        "name": "location",
+        "type": "text",
+        "label": "Location",
+        "help": "Location from which the search should originate. For example, `New York,United States`."
+    },
+    {
+        "name": "gl",
+        "type": "text",
+        "label": "Country",
+        "help": "Two-letter country code for the search. For example, `us`, `de`, `cz`. Defaults to `us`."
+    },
+    {
+        "name": "hl",
+        "type": "text",
+        "label": "Language",
+        "help": "Two-letter interface language code. For example, `en`, `de`, `cs`. Defaults to `en`."
+    },
+    {
+        "name": "time_period",
+        "type": "select",
+        "label": "Time Period",
+        "help": "Return only news published within the selected time period.",
+        "options": [
+            { "label": "Last hour", "value": "last_hour" },
+            { "label": "Last day", "value": "last_day" },
+            { "label": "Last week", "value": "last_week" },
+            { "label": "Last month", "value": "last_month" },
+            { "label": "Last year", "value": "last_year" }
+        ]
+    },
+    {
+        "name": "sort_by",
+        "type": "select",
+        "label": "Sort By",
+        "help": "Sort order of results. Leave empty to sort by relevance.",
+        "options": [
+            { "label": "Most recent", "value": "most_recent" }
+        ]
+    },
+    {
+        "name": "page",
+        "type": "uinteger",
+        "label": "Page",
+        "help": "Page number of results. Defaults to `1`."
+    }
+]

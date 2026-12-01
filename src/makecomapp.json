@@ -33,6 +33,21 @@
                     "samples": "modules/google-search/google-search.samples.iml.json",
                     "scope": "modules/google-search/google-search.scope.iml.json"
                 }
+            },
+            "googleNews": {
+                "label": "Search Google News",
+                "description": "Search news articles on Google News",
+                "moduleType": "search",
+                "connection": "connection1",
+                "altConnection": null,
+                "codeFiles": {
+                    "communication": "modules/google-news/google-news.communication.iml.json",
+                    "staticParams": "modules/google-news/google-news.static-params.iml.json",
+                    "mappableParams": "modules/google-news/google-news.mappable-params.iml.json",
+                    "interface": "modules/google-news/google-news.interface.iml.json",
+                    "samples": "modules/google-news/google-news.samples.iml.json",
+                    "scope": "modules/google-news/google-news.scope.iml.json"
+                }
             }
         },
         "function": {},

@@ -1,0 +1,24 @@
+{
+    "search_information": {
+        "query_displayed": "artificial intelligence",
+        "total_results": 12700000
+    },
+    "organic_results": [
+        {
+            "position": 1,
+            "title": "Opinion | You May Not Know It, but You Are Financing the A.I. Boom",
+            "link": "https://www.google.com/goto?url=...",
+            "source": "The New York Times",
+            "date": "17 hours ago",
+            "iso_date": "2026-11-30T10:01:51Z",
+            "snippet": "How higher borrowing costs, power bills and concentrated retirement accounts finance the A.I. boom.",
+            "thumbnail": "data:image/webp;base64,...",
+            "favicon": "data:image/png;base64,..."
+        }
+    ],
+    "search_metadata": {
+        "id": "search_...",
+        "status": "Success",
+        "json_url": "https://www.searchapi.io/api/v1/searches/search_..."
+    }
+}
