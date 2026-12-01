@@ -4,7 +4,7 @@
 	"headers": {                                          // Default HTTP headers for all modules and RPCs.
 		"Authorization": "Bearer {{connection.apiKey}}",  // Authorization by API key, which user will provide in the connection as parameter.
 		"Content-Type": "application/json",               // Specify JSON content type for requests.
-		 "X-SearchApi-Source": "Make"    // Identify the integration in API logs. oi
+		 "X-SearchApi-Source": "Make"    // Identify the integration in API logs.
 	},
 
 	// Default response handling

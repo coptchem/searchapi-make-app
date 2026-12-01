@@ -1,7 +1,40 @@
 [
     {
-        "name": "googleSearch",
-        "label": "Search Google",
-        "type": "json"
+        "name": "search_information",
+        "label": "Search Information",
+        "type": "collection",
+        "spec": [
+            { "name": "query_displayed", "label": "Query Displayed", "type": "text" },
+            { "name": "total_results", "label": "Total Results", "type": "number" }
+        ]
+    },
+    {
+        "name": "organic_results",
+        "label": "Organic Results",
+        "type": "array",
+        "spec": {
+            "type": "collection",
+            "spec": [
+                { "name": "position", "label": "Position", "type": "number" },
+                { "name": "title", "label": "Title", "type": "text" },
+                { "name": "link", "label": "Link", "type": "url" },
+                { "name": "source", "label": "Source", "type": "text" },
+                { "name": "displayed_link", "label": "Displayed Link", "type": "text" },
+                { "name": "snippet", "label": "Snippet", "type": "text" },
+                { "name": "date", "label": "Date", "type": "text" },
+                { "name": "thumbnail", "label": "Thumbnail", "type": "text" },
+                { "name": "favicon", "label": "Favicon", "type": "text" }
+            ]
+        }
+    },
+    {
+        "name": "search_metadata",
+        "label": "Search Metadata",
+        "type": "collection",
+        "spec": [
+            { "name": "id", "label": "Search ID", "type": "text" },
+            { "name": "status", "label": "Status", "type": "text" },
+            { "name": "json_url", "label": "JSON URL", "type": "url" }
+        ]
     }
 ]

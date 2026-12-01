@@ -1,1 +1,24 @@
-{}
+{
+    "search_information": {
+        "query_displayed": "artificial intelligence",
+        "total_results": 78
+    },
+    "organic_results": [
+        {
+            "position": 1,
+            "title": "What is artificial intelligence (AI)? Everything you need to know",
+            "link": "https://experiences.cleverstory.io/media/what-is-artificial-intelligence-ai-everything-you",
+            "source": "cleverstory.io",
+            "displayed_link": "https://experiences.cleverstory.io › media › what-is-artif...",
+            "snippet": "What is AI? Artificial intelligence (AI) is the simulation of human intelligence processes...",
+            "date": "Oct 1, 2024",
+            "thumbnail": "data:image/jpeg;base64,...",
+            "favicon": "data:image/png;base64,..."
+        }
+    ],
+    "search_metadata": {
+        "id": "search_...",
+        "status": "Success",
+        "json_url": "https://www.searchapi.io/api/v1/searches/search_..."
+    }
+}
